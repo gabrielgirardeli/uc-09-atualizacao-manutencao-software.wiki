@@ -32,7 +32,7 @@
 * Fix #2: Erros de português no texto inicial
   → Revisão e correção textual.
 
-* Fix #1: Nome do site incorreto na aba do navegador 
+*[Fix #1: Nome do site incorreto na aba do navegador 
   → O nome deve aparecer corretamente como "Patas Felizes.
 
 ---
