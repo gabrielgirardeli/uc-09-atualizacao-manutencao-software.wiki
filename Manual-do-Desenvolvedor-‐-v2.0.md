@@ -1,15 +1,15 @@
-# Manual do Desenvolvedor - v2.0
+# Manual do Desenvolvedor — Patas Felizes
+**v2.0**
 
-## 📱 Botão WhatsApp
+---
 
-* Link configurado:
-  → https://wa.me/554832324545
+## Botão WhatsApp
 
-* Número utilizado:
-  → +55 48 3232-4545
+**Link configurado**
+**Número:** +55 48 3232-4545
 
-* Como alterar:
-  → Basta editar o `href` no código HTML:
+**Como alterar o número:**
+Edite o atributo `href` no HTML:
 
 ```html
 <a href="https://wa.me/SEUNUMERO">
@@ -17,43 +17,41 @@
 
 ---
 
-## 🖼️ Galeria de Fotos
+## Galeria de Fotos
 
-* Localização no código:
-  → Seção `<section id="galeria">`
+**Localização no código:** `<section id="galeria">`
 
-* Como adicionar uma nova imagem:
-  → Copie e cole uma nova linha dentro do grid:
+**Como adicionar uma nova imagem:**
+Copie e cole o bloco abaixo dentro do grid da seção:
 
 ```html
 <img src="imagens/nova-imagem.jpg" alt="Descrição do pet"
-class="rounded-2xl shadow hover:scale-105 transition">
+  class="rounded-2xl shadow hover:scale-105 transition">
 ```
 
-* Importante:
-  → A imagem deve estar dentro da pasta `imagens/`
+> A imagem deve estar salva dentro da pasta `imagens/`.
 
 ---
 
-## 🎨 Estilos do Sistema
+## Estilos do Sistema
 
-* Cores principais (Tailwind):
+**Cores principais (Tailwind)**
 
-→ Amarelo principal: `bg-yellow-400`
-→ Amarelo escuro: `bg-yellow-500` / `bg-yellow-600`
-→ Texto padrão: `text-gray-700`
-→ Fundo leve: `bg-yellow-50`
+| Uso | Classe |
+|---|---|
+| Amarelo principal | `bg-yellow-400` |
+| Amarelo escuro | `bg-yellow-500` / `bg-yellow-600` |
+| Texto padrão | `text-gray-700` |
+| Fundo leve | `bg-yellow-50` |
 
-* Fonte utilizada:
-
-→ `Nunito` (importada do Google Fonts)
+**Fonte**
+O projeto utiliza **Nunito**, importada do Google Fonts:
 
 ```html
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 ```
 
-* Padrão geral:
-
-→ Layout responsivo com Tailwind
-→ Uso de `grid` e `flex`
-→ Componentes com `rounded-2xl` e `shadow`
+**Padrões gerais**
+- Layout responsivo com Tailwind CSS
+- Estrutura baseada em `grid` e `flex`
+- Componentes estilizados com `rounded-2xl` e `shadow`
